@@ -3,7 +3,13 @@
 Los pasos para crear un proyecto en **NetBeans** es el siguiente:
 
 ## 1. Uno
-Primeramente inicializamos el IDE NeatBeans en nuestra maquina en la cual vamos a operar 
+Primeramente inicializamos el IDE NeatBeans en nuestra maquina en la cual vamos a operar ya habiendo comprobado que tenemos descargado el IDE.
+
+
+
+
+
+
 
 
 
@@ -12,6 +18,7 @@ Primeramente inicializamos el IDE NeatBeans en nuestra maquina en la cual vamos 
 
 
 ## 2. Dos
+Luego de haber abierto el IDE procedemos a ubicar la palabra *file* en nuestra pantalla que deberia aparecer en la esquina izquierda superior.
 
 ## 3. Tres 
 
