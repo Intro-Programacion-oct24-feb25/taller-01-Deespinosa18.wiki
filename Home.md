@@ -67,7 +67,7 @@ Posterior a haber seleccionado la opción de new file veremos una nueva pestaña
 
 Luego de haber seleccionado Java with ant deberemos dar un nombre a nuestro proyecto y revisar en que parte de nuestro equipo el archivo sera localizado  para así posteriormente dar click en el boton de *Finish* y así poder crear nuestro primer proyecto en NETBEANS.
 
-![image](https://github.com/user-attachments/assets/846cd7be-85bf-4f35-b417-35786db8ef3e)
+![image](https://github.com/user-attachments/assets/c42b9d33-bca2-4ab2-bf2e-d8c857797d9e)
 
 
 
