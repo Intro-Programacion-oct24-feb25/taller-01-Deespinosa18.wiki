@@ -39,7 +39,7 @@ Para luego hacer una comprobación final buscando Python e inicializandolo, espe
 
 
 
-5. Luego de haber dado click en instalar y haber seleccionado el archivo o lugar donde queremos que este nuestro instalador de Pycharm,  lo buscaremos para así iniciar con el proceso de instalación predeterminado dandole click en el mismo, para luego darle permisos en nuestro computador a la aplicación y posterior continuar con el proceso de asignación de carpetas en nuestra computadora para así finalizar con la descarga, comprobando que este si ha sido descargado dando click en finish.
+5. Luego de haber dado click en instalar y haber seleccionado el archivo o lugar donde queremos que este nuestro instalador de Pycharm,  lo buscaremos para así iniciar con el proceso de instalación predeterminado dandole click en el mismo, para luego darle permisos en nuestro computador a la aplicación y posterior continuar con el proceso de asignación de carpetas en nuestra computadora para así finalizar con la descarga, comprobando que este si ha sido descargado dando click en finish e inicializando el programa para comprobar que no hay fallos en el mismo.
 
 
 
@@ -64,3 +64,12 @@ Para luego hacer una comprobación final buscando Python e inicializandolo, espe
 
 
 ![image](https://github.com/user-attachments/assets/c620eaed-71db-44c6-b6fd-da921b43f15d)
+
+
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/ea2ad884-1fcc-4a39-b9cf-776637d87bd3)
+
