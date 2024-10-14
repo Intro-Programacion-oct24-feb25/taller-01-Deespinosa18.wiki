@@ -31,8 +31,36 @@ Para luego hacer una comprobación final buscando Python e inicializandolo, espe
 
 
 
+4. Luego de haber comprobado que la descarga de Python ha sido correcta procederemos a instalar Pycharm abriendo Jetbrains en nuestro navegador para asi poder utilizar nuestras licencias estudiantiles 
+
+![image](https://github.com/user-attachments/assets/b092da3c-ad5b-4088-a712-fa691eaecbdf)
 
 
 
 
 
+5. Luego de haber dado click en instalar y haber seleccionado el archivo o lugar donde queremos que este nuestro instalador de Pycharm,  lo buscaremos para así iniciar con el proceso de instalación predeterminado dandole click en el mismo, para luego darle permisos en nuestro computador a la aplicación y posterior continuar con el proceso de asignación de carpetas en nuestra computadora para así finalizar con la descarga, comprobando que este si ha sido descargado dando click en finish.
+
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/9cd8f698-c6de-4e9c-be8a-0c85be35c4a7)
+
+
+
+
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/7cb04e76-998f-437f-9456-1ffdf5dc2d39)
+
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/c620eaed-71db-44c6-b6fd-da921b43f15d)
