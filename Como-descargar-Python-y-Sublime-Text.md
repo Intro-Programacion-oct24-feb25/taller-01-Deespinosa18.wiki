@@ -20,3 +20,19 @@
 
 
 
+
+Para luego hacer una comprobación final buscando Python e inicializandolo, esperando así que se despliegue en consola lo siguiente:
+
+
+
+
+![image](https://github.com/user-attachments/assets/66241ced-2421-4528-8404-706985d234a7)
+
+
+
+
+
+
+
+
+
