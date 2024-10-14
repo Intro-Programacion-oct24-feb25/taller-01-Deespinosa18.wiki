@@ -1,4 +1,5 @@
-## 1.  Primeramente vamos a inicializar nuestro navegador de preferencia, en el cual vamos a buscar la  sección de Download de python en el que debemos encontrar la version con la cual vamos a empezar a trabajar.
+## 1. 
+ Primeramente vamos a inicializar nuestro navegador de preferencia, en el cual vamos a buscar la  sección de Download de python en el que debemos encontrar la version con la cual vamos a empezar a trabajar.
 
 ![image](https://github.com/user-attachments/assets/16dd5658-cd58-4538-ae5e-75663fc3db62)
 
