@@ -24,11 +24,6 @@
 
 
 
-![image](https://github.com/user-attachments/assets/eb21b6ff-fb5e-4505-9622-e51cab2d1119)
-
-
-
-
 
 
 ![image](https://github.com/user-attachments/assets/4fecd7db-8b13-4723-927d-b37991550bb0)
