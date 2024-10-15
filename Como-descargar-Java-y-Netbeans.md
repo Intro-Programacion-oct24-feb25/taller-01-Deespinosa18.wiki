@@ -88,7 +88,7 @@
 
 
 
-## 7. Luego de haber finalizado la descarga para comprobar que la descarga se realizo correctamente iniciamos el IDE.
+## 7. Luego de haber finalizado la descarga para comprobar que la descarga se realizo correctamente iniciamos el IDE, posteriormente crearemos un acceso directo o lo pineamos en la barra de tareas para así poder acceder de manera facil al IDE y ahorrarnos tiempos.
 
 
 
