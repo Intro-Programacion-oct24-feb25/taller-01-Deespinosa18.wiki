@@ -52,5 +52,48 @@
  
 
 
+## 5. NetBeans 
+ Luego de haber realizado todos los pasos para descagar Java procederemos a buscar en nuestro navegador de preferencia NetBeans y nos iremos a la sección de Download y buscaremos la version de NetBeans 21 y descargaremos el instalador en nuestro equipo, para luego localizar el archivo en nuestro equipo e inicializarlo.
+
+
+
+![image](https://github.com/user-attachments/assets/82ae5c77-ae5e-4a40-a22b-04bcf2eab2cb)
+
+
+
+![image](https://github.com/user-attachments/assets/77db3513-213e-4b7d-b1e1-1bff483c474b)
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/d08648cf-3252-4743-9fb1-8f6a04f1c624)
+
+
+
+
+
+
+## 6. Proceso de descarga
+ Luego de haber inicializado la descarga debemos darle permisos y aceptar, luego dar click en NEXT y pulsar el boton de INSTALL Y finalizar dando finish.
+
+
+
+![image](https://github.com/user-attachments/assets/64438654-0129-4b9d-8da0-d4f5195af970)
+
+
+
+![image](https://github.com/user-attachments/assets/60e2a0a1-ebf0-464c-8927-3447ec283934)
+
+
+
+
+## 7. Luego de haber finalizado la descarga para comprobar que la descarga se realizo correctamente iniciamos el IDE.
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/d8cca65a-a175-4369-b717-1ad8d0c38204)
 
 
